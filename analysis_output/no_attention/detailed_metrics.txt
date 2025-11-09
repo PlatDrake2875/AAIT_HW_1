@@ -1,0 +1,109 @@
+
+============================================================
+Random Agent - logdir/200k_random/1
+============================================================
+Total episodes: 2376
+Average return: 1.37 ± 1.21
+Crafter score: 1.52%
+
+Achievement Success Rates:
+------------------------------------------------------------
+  wake_up                  :  93.31%
+  collect_sapling          :  50.55%
+  place_plant              :  45.12%
+  collect_wood             :  25.38%
+  collect_drink            :   9.09%
+  place_table              :   3.91%
+  make_wood_pickaxe        :   0.34%
+  eat_cow                  :   0.21%
+  make_wood_sword          :   0.17%
+  defeat_zombie            :   0.13%
+  defeat_skeleton          :   0.08%
+
+============================================================
+PPO Agent (seed 1) - logdir/200k_ppo/1
+============================================================
+Total episodes: 1078
+Average return: 2.88 ± 1.32
+Crafter score: 2.90%
+
+Achievement Success Rates:
+------------------------------------------------------------
+  wake_up                  :  93.78%
+  collect_sapling          :  87.20%
+  place_plant              :  82.93%
+  collect_wood             :  46.01%
+  collect_drink            :  38.78%
+  place_table              :  18.00%
+  eat_cow                  :   5.75%
+  make_wood_sword          :   3.34%
+  defeat_zombie            :   2.41%
+  make_wood_pickaxe        :   0.93%
+  defeat_skeleton          :   0.65%
+  collect_coal             :   0.09%
+  collect_stone            :   0.09%
+  place_stone              :   0.09%
+
+============================================================
+PPO Agent (seed 2) - logdir/200k_ppo/2
+============================================================
+Total episodes: 1094
+Average return: 3.01 ± 1.38
+Crafter score: 3.18%
+
+Achievement Success Rates:
+------------------------------------------------------------
+  wake_up                  :  92.32%
+  collect_sapling          :  88.39%
+  place_plant              :  85.01%
+  collect_wood             :  50.91%
+  collect_drink            :  38.21%
+  place_table              :  21.30%
+  eat_cow                  :   5.76%
+  defeat_zombie            :   5.21%
+  make_wood_sword          :   2.56%
+  make_wood_pickaxe        :   1.74%
+  defeat_skeleton          :   0.82%
+  collect_stone            :   0.27%
+  collect_coal             :   0.18%
+  place_stone              :   0.18%
+  place_furnace            :   0.09%
+
+============================================================
+PPO Agent (seed 3) - logdir/200k_ppo/3
+============================================================
+Total episodes: 1101
+Average return: 2.91 ± 1.39
+Crafter score: 3.04%
+
+Achievement Success Rates:
+------------------------------------------------------------
+  wake_up                  :  93.19%
+  collect_sapling          :  85.92%
+  place_plant              :  81.65%
+  collect_wood             :  48.50%
+  collect_drink            :  36.15%
+  place_table              :  22.16%
+  eat_cow                  :   6.36%
+  defeat_zombie            :   4.09%
+  make_wood_sword          :   2.36%
+  make_wood_pickaxe        :   1.45%
+  collect_stone            :   0.36%
+  defeat_skeleton          :   0.27%
+  collect_coal             :   0.18%
+  place_furnace            :   0.09%
+  place_stone              :   0.09%
+
+============================================================
+PPO AVERAGE (across seeds)
+============================================================
+Average Crafter Score: 3.04% ± 0.11%
+Average Return: 2.93 ± 0.05
+
+============================================================
+COMPARISON SUMMARY
+============================================================
+Random              : Score=  1.52%  Return=  1.37±1.21
+PPO-1               : Score=  2.90%  Return=  2.88±1.32
+PPO-2               : Score=  3.18%  Return=  3.01±1.38
+PPO-3               : Score=  3.04%  Return=  2.91±1.39

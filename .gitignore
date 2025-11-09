@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Training outputs and logs
+logdir/
+*.log
+
+# IDE settings
+.vscode/
+.claude/
+.idea/
+
+# Analysis outputs (if they're generated files)
+# Uncomment if you don't want to include these
+# analysis_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
